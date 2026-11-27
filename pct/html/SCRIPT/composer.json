@@ -1,0 +1,19 @@
+{
+  "name": "vendor_name/scheduled-job",
+  "description": "description",
+  "minimum-stability": "stable",
+  "license": "",
+  "authors": [
+    {
+      "name": "small",
+      "email": "email@example.com"
+    }
+  ],
+  "require": {
+    "php": "7.1.33",
+    "google/cloud-pubsub": "^1.30",
+    "spatie/async": "^1.5",
+    "guzzlehttp/guzzle": "^6.0",
+    "apache/log4php": "2.3.0"
+  }
+}

@@ -1,0 +1,26 @@
+0 5 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/Fin/online_cost/PR/CIChecking.php
+5,35 * * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/7370.php
+5 5 1 * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/BatchReceiving/batchReceiving.php
+30 12 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/BR/AutoCloseBR.php
+30 15 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/BR/BRScript.php
+45 5 1,16 * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/CostItem_autorenewal/CostItem_autorenewal.php
+4,19,34,49 * * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/CrystalReport/AutoUpdate/crystal_to_insight_updating.php
+5 16 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/CT/CT_Term_AC.php
+20 17,5 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/EC/ECBatch_NonHandShake.php
+# 7 21 * * 5 /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/EC/report/genecreport.php
+40 22 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/eForm/ot_escalation.php
+55 22 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/eForm/pr_escalation.php
+0,5,10,15,20,25,30,35,40,45,50,55 * * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/Misc/fixPCCostItem.php
+0 3 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/IS/EscalateIS.php
+1 23 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/IS/fixCNStatus.php
+0 1 1,15 * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/IS/ISFullPay_biweeklyISFullPay.php
+5 0 1,23,28 * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/ISPaidReport/genISPaidReport.php
+0 0 * * 4 /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/Misc/ChqReq_report_Email.php
+0 0 * * 3 /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/Misc/ChqReq_report_Email_test.php
+10 23 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/PCT_Report/GenRequesterReportNPM.php
+40 12 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/PCT_Report/GenRequesterReportNPM.php
+0 21 * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/SRCostReport/LoadSRCostData.php
+1 17 * * 1 /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/WeeklyNetworkCIRecvAg/genNetworkCIRecvAgReport.php
+0 15 * * 0 /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/del_tblHeavyQuery.php
+0 15 * * 6 /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/Staff/TempPwdCleanUp.php
+0 * * * * /php-script/docker-pct.sh -ver prod83 -script /php-script/pct/html/SCRIPT/BR/ContinueBR.php
